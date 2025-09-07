@@ -1,3 +1,8 @@
 import { Routes } from '@angular/router';
 
-export const routes: Routes = [];
+
+export const routes: Routes = [
+
+  {path:'users', loadChildren : ()=>import("./features/user/user.routes.module").then(m=>m.UserModule)},
+  {path:'',pathMatch:'full',redirectTo:'users'}
+];

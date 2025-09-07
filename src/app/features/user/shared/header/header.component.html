@@ -1,0 +1,44 @@
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a routerLink="/users/hero" class="logo d-flex align-items-center">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.webp" alt=""> -->
+        <i class="bi bi-buildings"></i>
+        <h1 class="sitename">MySchool</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a routerLink="/users/hero" routerLinkActive="active" class="active">Home</a></li>
+          <li class="dropdown"><a routerLink="/users/about"routerLinkActive="active"><span>About</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a routerLink="/users/about">About Us</a></li>
+              <li><a routerLink="/users/admissions">Admissions</a></li>
+              <li><a routerLink="/users/academics">Academics</a></li>
+              <li><a routerLink="/users/faculty-staff">Faculty &amp; Staff</a></li>
+              <li><a routerLink="/users/campus-facilities">Campus &amp; Facilities</a></li>
+            </ul>
+          </li>
+
+          <li><a routerLink="/users/studentlife" routerLinkActive="active">Students Life</a></li>
+          <li><a routerLink="/users/news"routerLinkActive="active">News</a></li>
+          <li><a routerLink="/users/events"routerLinkActive="active">Events</a></li>
+          <li><a routerLink="/users/alumni"routerLinkActive="active">Alumni</a></li>
+          <li class="dropdown"><a routerLink="/users/#"routerLinkActive="active"><span>More Pages</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a routerLink="/users/news-details">News Details</a></li>
+              <li><a routerLink="/users/event-details">Event Details</a></li>
+              <li><a routerLink="/users/privacy">Privacy</a></li>
+              <li><a routerLink="/users/terms-of-service">Terms of Service</a></li>
+              <li><a routerLink="/users/starter-page">Starter Page</a></li>
+            </ul>
+          </li>
+
+          <li><a routerLink="/users/contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
